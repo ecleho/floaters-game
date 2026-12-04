@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Floaters</title>
+<meta name="description" content="Floaters: an ocean survival game for Meta Quest. Drift, build, explore and survive, alone or with friends.">
+<style>
+  :root { --bg: #eef3f4; --card: #f9f7f2; --ink: #1e2a33; --soft: #4d5b66; --accent: #1f6f7d; --coral: #c9573e; --line: #d5dde0; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { background: linear-gradient(180deg, #1f6f7d 0%, #2f8f9c 100%); color: #f9f7f2; text-align: center; padding: 56px 20px 44px; }
+  header h1 { margin: 0; font-size: 56px; letter-spacing: 1px; }
+  header p { margin: 10px auto 0; max-width: 620px; font-size: 20px; opacity: 0.92; }
+  main { max-width: 860px; margin: 32px auto; padding: 0 20px; }
+  .hero { width: 100%; border-radius: 14px; border: 1px solid var(--line); display: block; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 28px 32px; margin: 24px 0; }
+  h2 { margin: 0 0 10px; font-size: 22px; color: var(--accent); }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin: 6px 0; }
+  .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 24px 0; }
+  .shots img { width: 100%; border-radius: 10px; border: 1px solid var(--line); display: block; }
+  footer { text-align: center; color: var(--soft); padding: 10px 20px 40px; font-size: 15px; }
+  a { color: var(--accent); }
+  @media (max-width: 600px) { header h1 { font-size: 42px; } section { padding: 22px 20px; } .shots { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Floaters</h1>
+  <p>An ocean survival game for Meta Quest. Drift, build, explore and survive, alone or with up to three friends.</p>
+</header>
+<main>
+  <img class="hero" src="img/raft-sunset.png" alt="A small raft drifting on the open sea at sunset">
+
+  <section>
+    <h2>Stranded at sea</h2>
+    <p>You wake up on a scrap of raft in the middle of the ocean. Pull junk from the waves, build your raft into a floating home, and find the four parts of a rescue radio that could finally bring help. Or play Endless mode and just keep drifting.</p>
+  </section>
+
+  <section>
+    <h2>Made for your hands</h2>
+    <ul>
+      <li>Move by pushing off the deck, climbing rocks and swimming with real strokes.</li>
+      <li>Fish, cook, purify water and craft tools, walls, roofs and a sail you steer by hand.</li>
+      <li>Drift through the Shallows, the Kelp Forest and the Deep, each with its own islands, wrecks and creatures.</li>
+      <li>Dive to sunken boats, climb island crags and explore reef lagoons, stilt villages and shipwrecks.</li>
+      <li>Play together online with voice chat, on the same raft and the same sea.</li>
+    </ul>
+  </section>
+
+  <div class="shots">
+    <img src="img/kelp-forest.png" alt="Swimming underwater in the Kelp Forest">
+    <img src="img/island-shore.png" alt="The shore of an island with palm trees">
+  </div>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Questions, bug reports or ideas: <a href="mailto:floatersvr@gmail.com">floatersvr@gmail.com</a><br>
+    Privacy: <a href="https://ecleho.github.io/floaters-privacy/">Floaters privacy policy</a></p>
+  </section>
+</main>
+<footer>Floaters is made by ecleho, an independent developer.</footer>
+</body>
+</html>
